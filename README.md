@@ -1,3 +1,21 @@
+# Kummer–Vandiver Conjecture
+
+## Original statement
+
+For every odd prime $p$, let $\mathbb{Q}(\zeta_p)^+$ be the maximal real subfield of $\mathbb{Q}(\zeta_p)$, and let $h_p^+$ be its class number. Then
+
+$$p \nmid h_p^+.$$
+
+## Source or original work
+
+William Hart, David Harvey and Wilson Ong, Irregular primes to two billion (arXiv:1605.02398v1, 2016), Section 1, item (2), p. 1. Journal DOI 10.1090/mcom/3211.
+
+## Definitions and assumptions
+
+$p$ is an odd prime and $\zeta_p$ is a primitive $p$-th root of unity.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
