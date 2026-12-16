@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-203352-93B8-KummerVandiverConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5e58ad51c441568271dfd8017915d9f34d91ee707a91d93d4afbe03463b624dc",
+      "source": {
+        "revision": "0f23759ecec35b30e3ec8c6fa08e83c7b6d33889",
+        "path": "README.md",
+        "sha256": "73856f94a7b253e445399082a98af05a6f6b93cc0fd7f5f33014911018cb8d4d",
+        "authors": [
+          "William Hart",
+          "David Harvey",
+          "Wilson Ong"
+        ],
+        "locator": "Irregular primes to two billion, arXiv:1605.02398v1, Section 1 (Introduction and summary of results), item (2), printed p. 1 and PDF p. 1.",
+        "prior_credit": "Hart, Harvey and Ong give the cited scholarly restatement and verify the conjecture for every odd prime below 2,147,483,648. Vandiver wrote in 1946 that he had conjectured the claim about twenty-five years earlier and that Furtwängler told him in 1928 that he had conjectured the same thing before Vandiver raised it with him. Ghate traces the conjecture to Kummer’s correspondence with Kronecker. The earliest wording and date await direct verification against Kummer’s letters."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every odd prime $p$, let $\\mathbb{Q}(\\zeta_p)^+$ be the maximal real subfield of $\\mathbb{Q}(\\zeta_p)$, and let $h_p^+$ be its class number. Then\n\n$$p \\nmid h_p^+.$$",
+          "title": "Kummer–Vandiver Conjecture",
+          "value": "The formalization fixes the divisibility question for the class number of the maximal real subfield at every odd prime. It gives a precise target for a proof or a single-prime counterexample."
+        },
+        "zh": {
+          "statement": "对每个奇素数 $p$，令 $\\mathbb{Q}(\\zeta_p)^+$ 为 $\\mathbb{Q}(\\zeta_p)$ 的最大实子域，记其类数为 $h_p^+$。则\n\n$$p \\nmid h_p^+.$$",
+          "title": "库默尔–范迪弗猜想",
+          "value": "本题用分圆域最大实子域的类数精确表述整除问题，并量化所有奇素数。这个命题可用于核验普遍证明，也可用于核验给出反例的单个奇素数。"
+        }
+      }
+    }
+  }
 }
